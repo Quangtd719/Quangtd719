@@ -63,7 +63,7 @@ Mình là sinh viên An toàn thông tin. Thích đào sâu vào web security, c
 ### `$ cat interests.log`
 
 - 🛡️ **Web security** — recon, SSRF, authz bugs, race conditions & mọi thứ thú vị ở giữa parser và business logic
-- 🚩 **CTF** — web, network
+- 🚩 **CTF** — web exploitation, network
 - 🛠️ **Tooling** — viết script Python/Bash để tự động hoá recon, exploitation và phân tích
 - 🐧 **Linux** — sống trong terminal, dockerize lab, thích mày mò hệ thống
 
