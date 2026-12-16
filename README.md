@@ -56,7 +56,7 @@ Mình là sinh viên An toàn thông tin. Thích đào sâu vào web security, c
 
 | Project | Mô tả | Link |
 | --- | --- | --- |
-| **Quang // Midnight Node** | Profile cá nhân — aurora · cyber neko edition (Cloudflare Pages) | [quangtd719.pages.dev](https://quangtd719.pages.dev) |
+| **Quang // Midnight Node** | Profile cá nhân | [quangtd719.pages.dev](https://quangtd719.pages.dev) |
 
 ---
 
