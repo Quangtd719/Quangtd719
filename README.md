@@ -7,7 +7,7 @@
 **`cybersecurity` · `ctf` · `code` · `midnight frequencies`**
 
 [![Website](https://img.shields.io/badge/Website-quangtd719.pages.dev-8b5cf6?style=for-the-badge&logo=cloudflare&logoColor=white)](https://quangtd719.pages.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-dailongdza-22d3ee?style=for-the-badge&logo=github&logoColor=0b0f24)](https://github.com/dailongdza)
+[![GitHub](https://img.shields.io/badge/GitHub-Quangtd719-22d3ee?style=for-the-badge&logo=github&logoColor=0b0f24)](https://github.com/Quangtd719)
 [![Location](https://img.shields.io/badge/Ho_Chi_Minh_City-Vietnam-a78bfa?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 </div>
@@ -19,7 +19,7 @@
 ```ts
 const quang = {
   name:     "Trần Đăng Quang",
-  handle:   "dailongdza",
+  handle:   "Quangtd719",
   role:     "Cybersecurity student",
   location: "Ho Chi Minh City, Vietnam",
   focus:    ["web security", "CTF", "recon & tooling"],
