@@ -1,0 +1,76 @@
+<div align="center">
+  <img src="assets/banner.svg" width="100%" alt="Quang // Midnight Node" />
+</div>
+
+<div align="center">
+
+**`cybersecurity` · `ctf` · `code` · `midnight frequencies`**
+
+[![Website](https://img.shields.io/badge/Website-quangtd719.pages.dev-8b5cf6?style=for-the-badge&logo=cloudflare&logoColor=white)](https://quangtd719.pages.dev)
+[![GitHub](https://img.shields.io/badge/GitHub-dailongdza-22d3ee?style=for-the-badge&logo=github&logoColor=0b0f24)](https://github.com/dailongdza)
+[![Location](https://img.shields.io/badge/Ho_Chi_Minh_City-Vietnam-a78bfa?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+
+</div>
+
+---
+
+### `$ whoami`
+
+```ts
+const quang = {
+  name:     "Trần Đăng Quang",
+  handle:   "dailongdza",
+  role:     "Cybersecurity student @ PTIT",
+  location: "Ho Chi Minh City, Vietnam",
+  focus:    ["web security", "CTF", "recon & tooling"],
+  motto:    "quiet mind, sharp code.",
+};
+```
+
+Mình là sinh viên An toàn thông tin tại **PTIT** (Học viện Công nghệ Bưu chính Viễn thông). Thích đào sâu vào web security, chơi CTF, và viết tool nhỏ phục vụ recon / phân tích.
+
+---
+
+### `$ cat stack.txt`
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-0b0f24?style=for-the-badge&logo=python&logoColor=22d3ee)
+![JavaScript](https://img.shields.io/badge/JavaScript-0b0f24?style=for-the-badge&logo=javascript&logoColor=facc15)
+![HTML5](https://img.shields.io/badge/HTML5-0b0f24?style=for-the-badge&logo=html5&logoColor=f472b6)
+![CSS3](https://img.shields.io/badge/CSS3-0b0f24?style=for-the-badge&logo=css3&logoColor=818cf8)
+![React](https://img.shields.io/badge/React-0b0f24?style=for-the-badge&logo=react&logoColor=61dafb)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0b0f24?style=for-the-badge&logo=tailwindcss&logoColor=22d3ee)
+![Linux](https://img.shields.io/badge/Linux-0b0f24?style=for-the-badge&logo=linux&logoColor=c7d2fe)
+![Docker](https://img.shields.io/badge/Docker-0b0f24?style=for-the-badge&logo=docker&logoColor=60a5fa)
+![Git](https://img.shields.io/badge/Git-0b0f24?style=for-the-badge&logo=git&logoColor=f472b6)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-0b0f24?style=for-the-badge&logo=portswigger&logoColor=ff6633)
+![Wireshark](https://img.shields.io/badge/Wireshark-0b0f24?style=for-the-badge&logo=wireshark&logoColor=22d3ee)
+
+</div>
+
+---
+
+### `$ ls projects/`
+
+| Project | Mô tả | Link |
+| --- | --- | --- |
+| **Quang // Midnight Node** | Profile cá nhân — aurora · cyber neko edition (Cloudflare Pages) | [quangtd719.pages.dev](https://quangtd719.pages.dev) |
+| **Giải Tích 1 (A1)** | Trang học tập thông minh cho môn Giải Tích 1 — PTIT | [dailongdza.github.io/giaitich1.github.io](https://dailongdza.github.io/giaitich1.github.io/) |
+
+---
+
+### `$ cat interests.log`
+
+- 🛡️ **Web security** — recon, SSRF, authz bugs, race conditions & mọi thứ thú vị ở giữa parser và business logic
+- 🚩 **CTF** — web, crypto, forensics, reverse, OSINT
+- 🛠️ **Tooling** — viết script Python/Bash để tự động hoá recon, exploitation và phân tích
+- 🐧 **Linux** — sống trong terminal, dockerize lab, thích mày mò hệ thống
+
+---
+
+<div align="center">
+
+*"no noise — just signal and craft."*
+
+</div>
