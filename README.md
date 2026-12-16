@@ -45,7 +45,7 @@ Mình là sinh viên An toàn thông tin. Thích đào sâu vào web security, c
 ![Docker](https://img.shields.io/badge/Docker-0b0f24?style=for-the-badge&logo=docker&logoColor=60a5fa)
 ![Git](https://img.shields.io/badge/Git-0b0f24?style=for-the-badge&logo=git&logoColor=f472b6)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-0b0f24?style=for-the-badge&logo=portswigger&logoColor=ff6633)
-![Nmap](https://img.shields.io/badge/Nmap-0b0f24?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjJkM2VlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDEyTDMuNSA4LjIiLz48cGF0aCBkPSJNMTIgMTJsOC41IDMuOCIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjIuMiIgZmlsbD0iIzIyZDNlZSIgc3Ryb2tlPSJub25lIi8%2BPGNpcmNsZSBjeD0iNCIgY3k9IjgiIHI9IjIiLz48Y2lyY2xlIGN4PSIyMCIgY3k9IjE2IiByPSIyIi8%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIyMSIgcj0iMS44Ii8%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIzIiByPSIxLjgiLz48L3N2Zz4%3D)
+![Nmap](https://img.shields.io/badge/Nmap-0b0f24?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjJkM2VlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTIgMTJzMy41LTcgMTAtNyAxMCA3IDEwIDctMy41IDctMTAgNy0xMC03LTEwLTdaIi8%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMyIvPjwvc3ZnPg%3D%3D)
 ![Wireshark](https://img.shields.io/badge/Wireshark-0b0f24?style=for-the-badge&logo=wireshark&logoColor=22d3ee)
 
 </div>
