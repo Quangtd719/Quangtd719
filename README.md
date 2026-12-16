@@ -60,16 +60,6 @@ Mình là sinh viên An toàn thông tin. Thích đào sâu vào web security, c
 
 ---
 
-### `$ cat achievements.log`
-
-- 🏆 **TUCTF 2026** — solved 7 web challenges: SuperSync, MedGraph: Reloaded, Lizard Dance Revolution, stale-press, Bootleg Casino, supply-drop, Rusty Rivets
-- 🏆 **bi0sCTF 2026** — solved web challenge *Never Trust*
-- 🏆 **x3c CTF** — solved web challenge *Tier List*
-- 🏆 **TVX CTF 2026** — solved network challenge *phantom-trace*
-- 🏆 **BiscuitLab** — solved web challenge *Galactic Command Uplink* (TOCTOU upload)
-
----
-
 ### `$ cat interests.log`
 
 - 🛡️ **Web security** — recon, SSRF, authz bugs, race conditions & mọi thứ thú vị ở giữa parser và business logic
