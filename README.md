@@ -36,6 +36,8 @@ Mình là sinh viên An toàn thông tin. Thích đào sâu vào web security, c
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-0b0f24?style=for-the-badge&logo=python&logoColor=22d3ee)
+![C](https://img.shields.io/badge/C-0b0f24?style=for-the-badge&logo=c&logoColor=a8b9cc)
+![C++](https://img.shields.io/badge/C++-0b0f24?style=for-the-badge&logo=cplusplus&logoColor=659ad2)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0b0f24?style=for-the-badge&logo=javascript&logoColor=facc15)
 ![HTML5](https://img.shields.io/badge/HTML5-0b0f24?style=for-the-badge&logo=html5&logoColor=f472b6)
 ![Linux](https://img.shields.io/badge/Linux-0b0f24?style=for-the-badge&logo=linux&logoColor=c7d2fe)
