@@ -20,14 +20,14 @@
 const quang = {
   name:     "Trần Đăng Quang",
   handle:   "dailongdza",
-  role:     "Cybersecurity student @ PTIT",
+  role:     "Cybersecurity student",
   location: "Ho Chi Minh City, Vietnam",
   focus:    ["web security", "CTF", "recon & tooling"],
   motto:    "quiet mind, sharp code.",
 };
 ```
 
-Mình là sinh viên An toàn thông tin tại **PTIT** (Học viện Công nghệ Bưu chính Viễn thông). Thích đào sâu vào web security, chơi CTF, và viết tool nhỏ phục vụ recon / phân tích.
+Mình là sinh viên An toàn thông tin. Thích đào sâu vào web security, chơi CTF, và viết tool nhỏ phục vụ recon / phân tích.
 
 ---
 
@@ -56,7 +56,7 @@ Mình là sinh viên An toàn thông tin tại **PTIT** (Học viện Công ngh�
 | Project | Mô tả | Link |
 | --- | --- | --- |
 | **Quang // Midnight Node** | Profile cá nhân — aurora · cyber neko edition (Cloudflare Pages) | [quangtd719.pages.dev](https://quangtd719.pages.dev) |
-| **Giải Tích 1 (A1)** | Trang học tập thông minh cho môn Giải Tích 1 — PTIT | [dailongdza.github.io/giaitich1.github.io](https://dailongdza.github.io/giaitich1.github.io/) |
+| **Giải Tích 1 (A1)** | Trang học tập thông minh cho môn Giải Tích 1 | [dailongdza.github.io/giaitich1.github.io](https://dailongdza.github.io/giaitich1.github.io/) |
 
 ---
 
