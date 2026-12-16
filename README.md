@@ -60,6 +60,13 @@ Mình là sinh viên An toàn thông tin. Thích đào sâu vào web security, c
 
 ---
 
+### `$ cat achievements.log`
+
+- 🏆 **Top 7 — TUCTF 2026** · Team Leader
+- 🏆 **Top 14 — TVX CTF 2026** · Team Leader
+
+---
+
 ### `$ cat interests.log`
 
 - 🛡️ **Web security** — recon, SSRF, authz bugs, race conditions & mọi thứ thú vị ở giữa parser và business logic
