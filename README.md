@@ -45,6 +45,7 @@ Mình là sinh viên An toàn thông tin. Thích đào sâu vào web security, c
 ![Docker](https://img.shields.io/badge/Docker-0b0f24?style=for-the-badge&logo=docker&logoColor=60a5fa)
 ![Git](https://img.shields.io/badge/Git-0b0f24?style=for-the-badge&logo=git&logoColor=f472b6)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-0b0f24?style=for-the-badge&logo=portswigger&logoColor=ff6633)
+![Nmap](https://img.shields.io/badge/Nmap-0b0f24?style=for-the-badge&logoColor=22d3ee)
 ![Wireshark](https://img.shields.io/badge/Wireshark-0b0f24?style=for-the-badge&logo=wireshark&logoColor=22d3ee)
 
 </div>
