@@ -66,6 +66,24 @@ Mình là sinh viên An toàn thông tin. Thích đào sâu vào web security, c
 
 ---
 
+### `$ cat security-research.log`
+
+<table>
+  <tr>
+    <td valign="middle" align="center" width="190">
+      <a href="https://github.com/WackoWiki/wackowiki/security/advisories/GHSA-mrgp-vcrv-wrcq">
+        <img src="https://img.shields.io/badge/CVSS_7.5-HIGH-dc2626?style=for-the-badge&logo=github&logoColor=white" alt="CVSS 7.5 High" />
+      </a>
+    </td>
+    <td valign="middle">
+      <b><a href="https://github.com/WackoWiki/wackowiki/security/advisories/GHSA-mrgp-vcrv-wrcq">GHSA-mrgp-vcrv-wrcq</a> — WackoWiki 6.3.3: unauthenticated arbitrary file read via path traversal in static route (<code>rewrite_mode=0</code>)</b><br/>
+      <sub>👤 Reported by <a href="https://github.com/Quangtd719">Quangtd719</a> · Published 2026-12-17 · <a href="https://github.com/WackoWiki/wackowiki/security/advisories/GHSA-mrgp-vcrv-wrcq">View advisory ↗</a></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### `$ cat interests.log`
 
 - 🛡️ **Web security** — recon, SSRF, authz bugs, race conditions & mọi thứ thú vị ở giữa parser và business logic
